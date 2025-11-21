@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Café Premium Color System */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Navy Blue - Primary Brand Color */
+    --primary: 215 35% 15%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Warm Gold - Accent Color */
+    --accent: 35 45% 65%;
+    --accent-foreground: 215 35% 15%;
+
+    /* Secondary - Light Blue Gray */
+    --secondary: 215 20% 95%;
+    --secondary-foreground: 215 35% 15%;
+
+    --muted: 215 15% 92%;
+    --muted-foreground: 215 15% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 15% 88%;
+    --input: 215 15% 88%;
+    --ring: 215 35% 15%;
+
+    --radius: 0.75rem;
+    
+    /* Custom Café Design Tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(215 35% 15%) 0%, hsl(215 30% 25%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(35 45% 65%) 0%, hsl(35 50% 55%) 100%);
+    --shadow-soft: 0 2px 8px -2px hsl(215 25% 15% / 0.08);
+    --shadow-medium: 0 8px 24px -4px hsl(215 25% 15% / 0.12);
+    --shadow-large: 0 16px 48px -8px hsl(215 25% 15% / 0.16);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 30% 10%;
+    --foreground: 0 0% 95%;
+
+    --card: 215 30% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 215 30% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 35 45% 65%;
+    --primary-foreground: 215 35% 15%;
+
+    --accent: 35 45% 65%;
+    --accent-foreground: 215 35% 15%;
+
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 60%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 35 45% 65%;
+    
+    --sidebar-background: 215 30% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 35 45% 65%;
+    --sidebar-primary-foreground: 215 35% 15%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 215 25% 20%;
+    --sidebar-ring: 35 45% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

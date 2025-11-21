@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shadcn UI theme (wajib ada) */
+@layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+}
